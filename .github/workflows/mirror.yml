@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   mirror:
+    # The template itself has nothing to mirror; a repo made from it runs.
+    if: github.repository != 'riseongamestudio/MirrorTemplate'
     runs-on: ubuntu-latest
     env:
       HAS_INDEX_TOKEN: ${{ secrets.UPM_INDEX_TOKEN != '' }}
