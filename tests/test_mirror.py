@@ -178,7 +178,7 @@ class ContractTests(unittest.TestCase):
 
     def test_compressed_file_total_member_budgets(self):
         data = archive_bytes()
-        for key, limit in [('MAX_ARCHIVE_BYTES', len(data)-1), ('MAX_FILE_BYTES', 8), ('MAX_TOTAL_BYTES', 10), ('MAX_FILES', 1)]:
+        for key, limit in [('MAX_ARCHIVE_BYTES', len(data)-1), ('MAX_ARCHIVE_FILE_BYTES', 8), ('MAX_ARCHIVE_TOTAL_BYTES', 10), ('MAX_FILES', 1)]:
             with self.subTest(key=key), patch.object(TOOLING[0], key, limit):
                 self.assert_error('E_ARCHIVE', lambda: self.producer.archive(data, package()))
 
