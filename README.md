@@ -62,7 +62,7 @@ Maintainer đọc artifact `mirror-receipt` và job summary: `discovered`, `exis
 | Index đã nhận yêu cầu nhưng client chưa thấy version | Registry maintainer kiểm quarantine, snapshot/Pages/deployed receipt theo runbook UPM; người tích hợp kiểm scope và packages-lock sau Unity resolve |
 | Lịch Mirror bị tắt | Repo maintainer bật lại workflow từ Actions hoặc chạy gh enable thủ công; cron đã tắt không tự chạy để cứu chính nó |
 
-Maintainer theo [runbook UPM tại revision đã pin](https://github.com/riseongamestudio/upm/blob/5afd0cf00bbfd6c1ec6ceb7006bcffb82373b5a4/docs/troubleshooting.md) để phân vai quyền mirror/Index/Pages, chẩn đoán và phục hồi. Người tạo Release ngoài workflow chạy Index tay hoặc chờ lịch. Maintainer không coi thời gian lịch hay dispatch là SLA; thao tác ghi token và thay asset thật thuộc bước vận hành được phê duyệt riêng.
+Maintainer theo [runbook UPM tại revision đã pin](https://github.com/riseongamestudio/upm/blob/e5542e61a264342e4cca91761aa0f976b6de8728/docs/troubleshooting.md) để phân vai quyền mirror/Index/Pages, chẩn đoán và phục hồi. Người kiểm dùng doctor của UPM theo runbook để tải dist và đối chiếu checksum đã served; Index `COMPLETE` không xác nhận dist cũ còn nguyên vẹn vì Index bỏ qua version đã served. Người tạo Release ngoài workflow chạy Index tay hoặc chờ lịch. Maintainer không coi thời gian lịch hay dispatch là SLA; thao tác ghi token và thay asset thật thuộc bước vận hành được phê duyệt riêng.
 
 ## Dùng trong project
 
